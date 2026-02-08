@@ -1,0 +1,19 @@
+.button{
+    display: block;
+    margin: 25px auto;
+    width: 400px;
+    height: 100px;
+}
+
+.table{
+    margin: 0 auto;
+}
+
+.item{
+    height: 60px;
+    width: 60px;
+    font-size: 48px;
+    background-color: rgb(69, 187, 161);
+    padding: 8px;
+    text-align: center;
+}
